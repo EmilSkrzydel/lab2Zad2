@@ -37,7 +37,7 @@ int main()
                     cout << "Kolejka jest pusta.\n";
                 }
                 else {
-                    auto top = pq.top();
+                    pair<int, int> top = pq.top();
                     pq.pop();
                     cout << "Usunieto wartosc " << top.second << " o priorytecie " << top.first << "\n";
                 }
